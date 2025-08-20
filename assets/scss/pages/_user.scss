@@ -1,0 +1,30 @@
+// nav btn 背景顏色
+.tab-btn-bg{
+    .nav-link{
+        background-color: $white;
+    }
+}
+
+// 個人資料 大頭貼
+.user-imgUpload{
+    width: 120px;
+    height: 120px;
+}
+
+// 更新密碼 modal 寬度
+.modal-dialog{
+    width: 480px;
+}
+
+// 職旅計劃 左側區塊
+.side-width{
+    width: 300px;
+}
+@media(max-width:768px){
+    .side-width{
+        width: 100%;
+        display: flex;
+        justify-content:space-between;
+        margin-bottom: 16px;
+    }
+}

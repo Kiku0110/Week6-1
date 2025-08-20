@@ -1,0 +1,22 @@
+.bg-banner{
+    background-image: url("https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week6/service/banner-bg-pc.png?raw=true");
+    max-width: 100%;
+    background-repeat: no-repeat;
+    background-position: center center;
+	background-size: cover;
+}
+.swiper-slide {
+    width: auto;
+    height: auto;
+}
+.card{
+	width: 100%;
+}
+// 漸層色背景
+.bg-color{
+    background:linear-gradient(to bottom, $natural-95 80%, $white 20%);
+}
+.th-120{
+    width: 120px;
+    height: 67px;
+}

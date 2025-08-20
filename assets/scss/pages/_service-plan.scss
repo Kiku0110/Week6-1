@@ -1,0 +1,43 @@
+// 自定義 ul li 樣式
+ul{
+    list-style: none;
+}
+ul li{
+    margin-bottom: 4px;
+}
+.card{
+    ul li::before{
+        content: url('/assets/images/Vector.svg');
+        margin-right: 8px;
+    }
+}
+// card-badge 圓角{
+.card-badge{
+    border-radius: 10px 0 10px 0;
+}
+
+// 基礎諮詢服務 card
+.col{
+    .card{
+        max-width: 100%;
+        height: 100%;
+    }
+    img{
+        width: 160px;
+        height: 160px;
+        margin: 0 auto;
+    }
+}
+
+//section 漸層色背景
+.bg-color{
+    background:linear-gradient(to bottom, $natural-95 50%, $white 50%);
+}
+.box-secondary-50{
+    max-width: 856px;
+    margin: 0 auto;
+    background-image: url("https://raw.githubusercontent.com/hexschool/2022-web-layout-training/c07852c7f1c21031d6380bb4398e2163f71122c9/2025-week6/service/subscribe-3.svg");
+    background-repeat: no-repeat;
+    background-position:top right;
+    object-fit: cover;
+}
